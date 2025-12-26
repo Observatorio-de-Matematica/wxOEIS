@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(floor(n^2/4),n,0,50);
+/* oeis.org/A002620 */
+makelist(floor(n^2/4), n, 0, 50); /* Martin Ettl, Oct 17 2012 */ (SageMath) def A002620(): x, y = 0, 1 yield x while true: yield x x, y = x + y, x//y + 1 a = A002620(); print([next(a) for i in range(58)]) # Peter Luschny, Dec 17 2015 (GAP) # using the formula by Paul Barry A002620 := List([1..10^4], n-&gt; (2*n^2 - 1 + (-1)^n)/8); # Muniru A Asiru, Feb 01 2018
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

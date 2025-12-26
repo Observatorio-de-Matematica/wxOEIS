@@ -2,11 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-a[0]:0$ 
-a[1]:1$
-a[2]:7$ 
-a[n]:=7*a[n-1] - 14*a[n-2] + 7*a[n-3];
-makelist(a[n], n, 0, 25);
+/* oeis.org/A217274 */
+a[0]:0$ a[1]:1$ a[2]:7$ a[n]:=7*a[n-1] - 14*a[n-2] + 7*a[n-3]; makelist(a[n], n, 0, 25); /* Martin Ettl, Oct 11 2012 */ (PARI) concat(0, Vec(x/(1-7*x+14*x^2-7*x^3) + O(x^40))) \\ Michel Marcus, Jul 25 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A100774 */
 A100774(n):=2*(3^n - 1)$
 makelist(A100774(n),n,0,30);
 /* [wxMaxima: input   end   ] */

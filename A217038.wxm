@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A217038 */
 makelist(floor(n*(%pi - 1)/(%pi - 2)),n,1,65);
 /* [wxMaxima: input   end   ] */
 

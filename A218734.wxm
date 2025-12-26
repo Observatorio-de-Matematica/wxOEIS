@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218734 */
 A218734(n):=(31^n-1)/30$
 makelist(A218734(n),n,0,30);
 /* [wxMaxima: input   end   ] */

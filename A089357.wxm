@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A089357 */
 A089357(n):=2^(6*n)$
 makelist(A089357(n),n,0,20);
 /* [wxMaxima: input   end   ] */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A101214 */
 A101214(n):=n*(n+1)^2*(n+2)^3*(n+3)^4$ makelist(A101214(n),n,0,20);
 /* [wxMaxima: input   end   ] */
 

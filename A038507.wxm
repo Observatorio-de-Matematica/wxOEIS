@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A038507
+/* oeis.org/A038507 */
+A038507(n):= n!+1$ makelist(A038507(n), n, 0, 30); /* Martin Ettl, Nov 03 2012 */ (PARI) a(n)=n!+1 \\ Charles R Greathouse IV, Nov 20 2012
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

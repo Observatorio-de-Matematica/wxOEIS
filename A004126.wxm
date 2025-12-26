@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A004126 */
 A004126(n):=n*(7*n^2-1)/6$ makelist(A004126(n),n,0,30);
 /* [wxMaxima: input   end   ] */
 

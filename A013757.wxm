@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A013757 */
 makelist(15^(3*n+2),n,0,20);
 /* [wxMaxima: input   end   ] */
 

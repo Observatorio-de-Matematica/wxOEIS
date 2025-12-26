@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A218733(n):=floor((30^n-1)/29)$
-makelist(A218733(n),n,0,30);
+/* oeis.org/A218733 */
+A218733(n):=floor((30^n-1)/29)$ makelist(A218733(n), n, 0, 30); /* Martin Ettl, Nov 05 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

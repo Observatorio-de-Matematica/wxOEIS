@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A094978 */
 A094978(n):=floor(11^n/3^n)$ makelist(A094978(n),n,0,60);
 /* [wxMaxima: input   end   ] */
 

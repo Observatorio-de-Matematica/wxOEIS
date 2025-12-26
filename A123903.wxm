@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A123903(n):=n*2^((n-1)*(n-2)/2)$
-makelist(A123903(n),n,0,17);
+/* oeis.org/A123903 */
+A123903(n):=n*2^((n-1)*(n-2)/2)$ makelist(A123903(n), n, 0, 17); /* Martin Ettl, Nov 13 2012 */ (PARI) vector(20, n, n--; n*2^binomial(n-1, 2)) \\ G. C. Greubel, Aug 06 2019
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

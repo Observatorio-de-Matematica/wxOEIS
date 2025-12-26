@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A064108 */
 A064108(n):=(20^n-1)/19$
 makelist(A064108(n),n,1,30);
 /* [wxMaxima: input   end   ] */

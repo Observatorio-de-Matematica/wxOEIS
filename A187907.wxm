@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A187907 */
 makelist(floor((4-sqrt(5))*n),n,1,100);
 /* [wxMaxima: input   end   ] */
 

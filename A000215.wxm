@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A000215(n):=2^(2^n)+1$ makelist(A000215(n),n,0,10);
+/* oeis.org/A000215 */
+A000215(n):=2^(2^n)+1$ makelist(A000215(n), n, 0, 10); /* Martin Ettl, Dec 10 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

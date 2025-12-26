@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A001014(n):=n^6$
-makelist(A001014(n),n,0,30);
+/* oeis.org/A001014 */
+A001014(n):=n^6$ makelist(A001014(n), n, 0, 30); /* Martin Ettl, Nov 05 2012 */ (PARI) A001014(n)=n^6 \\ Charles R Greathouse IV, Sep 24 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

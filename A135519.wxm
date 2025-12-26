@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A135519 */
 A135519(n):=(14^n-1)/13$
 makelist(A135519(n),n,1,30);
 /* [wxMaxima: input   end   ] */

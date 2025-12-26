@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist((2*n*(n+5)+(2*n+1)*(-1)^n-1)/8, n, 1, 56);
+/* oeis.org/A217571 */
+makelist((2*n*(n+5)+(2*n+1)*(-1)^n-1)/8, n, 1, 56); /* Martin Ettl, Oct 15 2012 */
 /* [wxMaxima: input   end   ] */
 
 

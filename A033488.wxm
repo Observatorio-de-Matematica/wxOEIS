@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A033488 */
 A033488(n):=n*(n+1)*(n+2)*(n+3)/6$ makelist(A033488(n),n,0,20);
 /* [wxMaxima: input   end   ] */
 

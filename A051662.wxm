@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A051662(n):=((8*n+21)*n+19)*n/6+1$ makelist(A051662(n),n,0,15);
+/* oeis.org/A051662 */
+A051662(n):=((8*n+21)*n+19)*n/6+1$ makelist(A051662(n), n, 0, 15); /* Martin Ettl, Dec 13 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

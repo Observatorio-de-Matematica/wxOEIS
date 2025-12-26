@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A184812 */
 r:sqrt(2)$ s:sqrt(3)$  t:sqrt(5)$
 makelist(n+floor(n*s/r)+floor(n*t/r),n,1,50);
 /* [wxMaxima: input   end   ] */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A048694 */
 a[0]:1$
 a[1]:5$
 a[n]:=4*a[n-1]+2*a[n-2]$

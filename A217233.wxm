@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A217233 */
 L:taylor((1-2*x+x^2)/(1-3*x-3*x^2+x^3), x, 0, 15);
 makelist(coeff(L, x, n), n, 0, 15);
 /* [wxMaxima: input   end   ] */

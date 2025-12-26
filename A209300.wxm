@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A209300 */
 makelist(mod((n+1)^((n+1)!),(n!)^n),n,1,10);
 /* [wxMaxima: input   end   ] */
 

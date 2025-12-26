@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A096046 */
 A096046(n):=(1/4)*(7*9^n-3)$ makelist(A096046(n),n,0,30);
 /* [wxMaxima: input   end   ] */
 

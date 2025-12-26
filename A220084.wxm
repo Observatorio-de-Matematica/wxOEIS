@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A220084 */
 A220084(n):=(n+1)*(20*n^2 + 19*n + 6)/6$ makelist(A220084(n),n,0,20);
 /* [wxMaxima: input   end   ] */
 

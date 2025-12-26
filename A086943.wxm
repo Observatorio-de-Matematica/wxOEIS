@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A086943 */
 A086943(n):=3*10^n-7$
 makelist(A086943(n),n,1,17);
 /* [wxMaxima: input   end   ] */

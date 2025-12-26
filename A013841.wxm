@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A013841 */
 makelist(6^(5*n+4),n,0,20);
 /* [wxMaxima: input   end   ] */
 

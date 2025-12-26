@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(2^floor(n/2), n, 0, 50);
+/* oeis.org/A016116 */
+makelist(2^floor(n/2), n, 0, 50); /* Martin Ettl, Oct 17 2012 */ (SageMath) def A016116(): x, y = -1, 0 while True: yield -x x, y = x + y, x - y a = A016116(); [next(a) for i in range(40)] # Peter Luschny, Jul 11 2013 (GAP) List([0..45], n-&gt;2^Int(n/2)); # Muniru A Asiru, Apr 03 2018
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

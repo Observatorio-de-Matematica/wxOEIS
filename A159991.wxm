@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A159991(n):=60^n$
-makelist(A159991(n),n,0,30);
+/* oeis.org/A159991 */
+A159991(n):=60^n$ makelist(A159991(n), n, 0, 30); /* Martin Ettl, Nov 05 2012 */ (PARI) a(n)=60^n \\ Charles R Greathouse IV, Jun 19 2015 (PARI) powers(60, 8) \\ Charles R Greathouse IV, Jun 19 2015 (GAP) List([0..20], n-&gt;60^n); # Muniru A Asiru, Nov 21 2018
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

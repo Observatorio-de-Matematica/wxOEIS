@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A015577 */
 a[0]:0$
 a[n]:=9^(n-1)-a[n-1]$
 A015577(n):=a[n]$

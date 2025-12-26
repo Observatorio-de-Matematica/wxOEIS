@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218122 */
 a[0]:1$
 a[1]:1$
 a[2]:1$

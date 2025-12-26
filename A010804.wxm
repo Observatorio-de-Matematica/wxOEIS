@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A010804(n):=n^16$
-makelist(A010804(n),n,0,10);
+/* oeis.org/A010804 */
+A010804(n):=n^16$ makelist(A010804(n), n, 0, 10); /* Martin Ettl, Nov 12 2012 */ (PARI) A010804(n)=n^16 \\ Charles R Greathouse IV, Jun 28 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

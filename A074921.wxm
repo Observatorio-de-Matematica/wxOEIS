@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A074921 */
 fpprec : 100$ ev(bfloat((%pi+%e)/2-(%pi*%e)^(1/2)));
 /* [wxMaxima: input   end   ] */
 

@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A217971(n):=2^(2*n+1)*(2*n+1)*n^(2*n)$ makelist(A217971(n),n,1,10);
+/* oeis.org/A217971 */
+A217971(n):=2^(2*n+1)*(2*n+1)*n^(2*n)$ makelist(A217971(n), n, 1, 10); /* Martin Ettl, Nov 15 2012 */ (PARI) a(n) = {2^(2*n+1) * (2*n+1)*n^(2*n)} \\ Andrew Howroyd, Apr 28 2020 CROSSREFS Cf. A214458, A218085. Sequence in context: A008977 A159392 A064596 * A296652 <a href="/A092706" title="Ooguri-Vafa invariants of disk degeneracies for brane III in the O
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A002477 */
 A002477(n):=((10^n - 1)/9)^2$
 makelist(A002477(n),n,1,10);
 /* [wxMaxima: input   end   ] */

@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A100412(n):=8*10^n-7$
-makelist(A100412(n),n,0,17);
+/* oeis.org/A100412 */
+A100412(n):=8*10^n-7$ makelist(A100412(n), n, 0, 17); /* Martin Ettl, Nov 08 2012 */ (PARI) Vec((1+62*x)/((1-x)*(1-10*x)) + O(x^100)) \\ Colin Barker, Oct 14 2014
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

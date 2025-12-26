@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218747 */
 A218747(n):=(44^n-1)/43$
 makelist(A218747(n),n,0,30);
 /* [wxMaxima: input   end   ] */

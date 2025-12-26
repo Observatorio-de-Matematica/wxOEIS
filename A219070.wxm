@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A219070 */
 A219070(n):=(46*n^5 + 30*n^4 + 15*n^3-n)/30$
 makelist(A219070(n),n,0,30);
 /* [wxMaxima: input   end   ] */

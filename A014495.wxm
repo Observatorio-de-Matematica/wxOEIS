@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A014495
+/* oeis.org/A014495 */
+A014495(n):=binomial(n, floor(n/2))-1$ makelist(A014495(n), n, 0, 30); /* Martin Ettl, Nov 01 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

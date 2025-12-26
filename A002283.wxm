@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A002283(n):=10^n-1$
-makelist(A002283(n),n,0,20);
+/* oeis.org/A002283 */
+A002283(n):=10^n-1$ makelist(A002283(n), n, 0, 20); /* Martin Ettl, Nov 08 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

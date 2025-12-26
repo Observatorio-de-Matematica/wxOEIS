@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A094996 */
 A094996(n):=floor(10^n/9^n)$ makelist(A094996(n),n,0,60);
 /* [wxMaxima: input   end   ] */
 

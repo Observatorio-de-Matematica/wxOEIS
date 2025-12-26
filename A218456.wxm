@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218456 */
 A218456(n):=2*n^3-313*n^2+6823*n-13633$
 makelist(A218456(n),n,0,30);
 /* [wxMaxima: input   end   ] */

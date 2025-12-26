@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A100413(n):=6*10^n-8$
-makelist(A100413(n),n,1,17);
+/* oeis.org/A100413 */
+A100413(n):=6*10^n-8$ makelist(A100413(n), n, 1, 17); /* Martin Ettl, Nov 08 2012 */ (PARI) Vec(4*x*(5*x+13)/((x-1)*(10*x-1)) + O(x^100)) \\ Colin Barker, Oct 14 2014
 /* [wxMaxima: input   end   ] */
 
 /* [wxMaxima: input   start ] */

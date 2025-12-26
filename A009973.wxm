@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A009973 */
 A009973(n):=29^n$
 makelist(A009973(n),n,0,30);
 /* [wxMaxima: input   end   ] */

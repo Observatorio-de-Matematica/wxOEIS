@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A206981 */
 A080097(n):=fib(n+2)^2-1$
 A206981(n):=(A080097(n)+1)*4$
 makelist(A206981(n),n,0,20);

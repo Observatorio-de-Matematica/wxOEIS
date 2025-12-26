@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(1 + 2*n^2 + 3*n^3 + 4*n^4 +5*n^5 + 6*n^6,n,0,20);
+/* oeis.org/A209264 */
+makelist(1 + 2*n^2 + 3*n^3 + 4*n^4 +5*n^5 + 6*n^6, n, 0, 20); /* Martin Ettl, Jan 25 2013 */ (PARI) for(n=0, 30, print1(1 + sum(k=2, 6, k*n^k), &quot;, &quot;)) \\ G. C. Greubel, Jan 04 2018
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

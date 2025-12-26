@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A076111(n):=prod(1+n*k,k,1,n)$
-makelist(A076111(n),n,0,30);
+/* oeis.org/A076111 */
+A076111(n):=prod(1+n*k, k, 1, n)$ makelist(A076111(n), n, 0, 30); /* Martin Ettl, Nov 07 2012 */ (PARI) vector(16, n, my(m=n-1); prod(j=1, m, j*m+1)) \\ G. C. Greubel, Mar 04 2020
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A060757 */
 A060757(n):=4^(n^2)$
 makelist(A060757(n),n,0,30);
 /* [wxMaxima: input   end   ] */

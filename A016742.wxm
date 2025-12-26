@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist((2*n)^2,n,0,20);
+/* oeis.org/A016742 */
+makelist((2*n)^2, n, 0, 20); /* Martin Ettl, Jan 22 2013 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A014904 */
 a[1]:1$
 a[2]:22$
 a[3]:443$

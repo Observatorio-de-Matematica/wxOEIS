@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A178632 */
 A178632(n):=45*((10^n-1)/9)^2$
 makelist(A178632(n),n,1,12);
 /* [wxMaxima: input   end   ] */

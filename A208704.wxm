@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A208704 */
 A208704(n):=4*7^n$
 makelist(A208704(n),n,0,20);
 /* [wxMaxima: input   end   ] */

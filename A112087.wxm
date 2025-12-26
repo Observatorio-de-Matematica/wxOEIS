@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A112087 */
 makelist(4*n^2 - 4*n + 4,n,1,55);
 /* [wxMaxima: input   end   ] */
 

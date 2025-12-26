@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A060761 */
 A060761(n):=9^(n^2)$
 makelist(A060761(n),n,0,30);
 /* [wxMaxima: input   end   ] */

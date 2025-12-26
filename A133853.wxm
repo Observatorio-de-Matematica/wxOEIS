@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A133853 */
 A133853(n):=(64^n-1)/63$
 makelist(A133853(n),n,0,20);
 /* [wxMaxima: input   end   ] */

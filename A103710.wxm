@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A103710 */
 fpprec : 100$ ev(bfloat(sqrt(2) + log(1 + sqrt(2))));
 /* [wxMaxima: input   end   ] */
 

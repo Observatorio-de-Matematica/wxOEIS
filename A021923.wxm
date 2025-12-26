@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A021923 */
 fpprec : 100$ ev(bfloat(1/919));
 /* [wxMaxima: input   end   ] */
 

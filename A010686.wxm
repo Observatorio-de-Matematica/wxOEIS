@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A010686 */
 A010686(n):=if mod(n,2)=0 then 1 else 5$
 makelist(A010686(n),n,0,30);
 /* [wxMaxima: input   end   ] */

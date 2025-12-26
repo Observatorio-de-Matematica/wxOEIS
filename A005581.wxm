@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A005581(n):=(n-1)*n*(n+4)/6$ makelist(A005581(n),n,0,20);
+/* oeis.org/A005581 */
+A005581(n):=(n-1)*n*(n+4)/6$ makelist(A005581(n), n, 0, 50); /* Martin Ettl, Dec 18 2012 */ (SageMath) [(n-1)*n*(n+4)/6 for n in range(50)] # Danny Rorabaugh, Apr 20 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

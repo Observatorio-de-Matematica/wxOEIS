@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A016763 */
 A016763(n):=(2*n+1)^11$
 makelist(A016763(n),n,0,20);
 /* [wxMaxima: input   end   ] */

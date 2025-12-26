@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A217652 */
 A217652(n):=2^(n^2-3*n+2)*n$
 makelist(A217652(n),n,0,10);
 /* [wxMaxima: input   end   ] */

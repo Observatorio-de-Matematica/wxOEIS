@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A027620 */
 A027620(n):=n + (n+1)^2 + (n+2)^3$ makelist(A027620(n),n,0,15);
 /* [wxMaxima: input   end   ] */
 

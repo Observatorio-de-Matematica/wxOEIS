@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A002279(n):=5*(10^n-1)/9$
-makelist(A002279(n),n,0,20);
+/* oeis.org/A002279 */
+A002279(n):=5*(10^n-1)/9$ makelist(A002279(n), n, 0, 30); /* Martin Ettl, Nov 08 2012 */ (PARI) a(n)=5*(10^n-1)/9 \\ Charles R Greathouse IV, Sep 24 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

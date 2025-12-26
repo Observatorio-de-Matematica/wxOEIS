@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A024001 */
 A024001(n):=1-n^3$
 makelist(A024001(n),n,0,30);
 /* [wxMaxima: input   end   ] */

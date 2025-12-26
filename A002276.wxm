@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A002276 */
 A002276(n):=2*(10^n - 1)/9$
 makelist(A002276(n),n,0,20);
 /* [wxMaxima: input   end   ] */

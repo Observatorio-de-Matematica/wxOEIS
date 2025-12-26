@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist((11*n+10)^6,n,0,30);
+/* oeis.org/A017514 */
+makelist((11*n+10)^6, n, 0, 30); /* Martin Ettl, Oct 21 2012 */ (PARI) vector(21, n, (11*n-1)^6) \\ G. C. Greubel, Oct 29 2019
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

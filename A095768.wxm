@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A095768 */
 A095768(n):=2^(n+1)-n$
 makelist(A095768(n),n,1,30);
 /* [wxMaxima: input   end   ] */

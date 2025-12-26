@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A105163(n):=(n^3 - 7*n + 12)/6$ makelist(A105163(n),n,1,20);
+/* oeis.org/A105163 */
+A105163(n):=(n^3 - 7*n + 12)/6$ makelist(A105163(n), n, 1, 20); /* Martin Ettl, Dec 18 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

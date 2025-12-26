@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A195122 */
 makelist(2*n-floor(n*((1+sqrt(5))/2)/2),n,0,64);
 /* [wxMaxima: input   end   ] */
 

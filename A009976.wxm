@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A009976(n):=32^n$
-makelist(A009976(n),n,0,30);
+/* oeis.org/A009976 */
+A009976(n):=32^n$ makelist(A009976(n), n, 0, 30); /* Martin Ettl, Nov 07 2012 */ (PARI) a(n)=32^n \\ Charles R Greathouse IV, Sep 24 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218445 */
 A218445[n]:=sum(floor(n/(5*k+2)),k,0,n)$
 makelist(A218445[n],n,0,80);
 /* [wxMaxima: input   end   ] */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A210527 */
 makelist(9*n^2 + 39*n + 83,n,0,30);
 /* [wxMaxima: input   end   ] */
 

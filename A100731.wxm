@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A100731 */
 makelist(3^(n!),n,0,5);
 /* [wxMaxima: input   end   ] */
 

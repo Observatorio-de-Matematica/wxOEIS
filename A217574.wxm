@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist((n^2)*(n^2-1)*(n^2-2)*(n^2-3), n, 0, 25);
+/* oeis.org/A217574 */
+makelist((n^2)*(n^2-1)*(n^2-2)*(n^2-3), n, 0, 25); /* Martin Ettl, Oct 11 2012 */ (PARI) a(n)=(n^2)*(n^2-1)*(n^2-2)*(n^2-3); /* Joerg Arndt, Oct 12 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

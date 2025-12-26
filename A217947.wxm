@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A217947(n):=(n+1)*(n^3+15*n^2+74*n+132)/12$
-makelist(A217947(n),n,0,30);
+/* oeis.org/A217947 */
+A217947(n):=(n+1)*(n^3+15*n^2+74*n+132)/12$ makelist(A217947(n), n, 0, 30); /* Martin Ettl, Nov 08 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

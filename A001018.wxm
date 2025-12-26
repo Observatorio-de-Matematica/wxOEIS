@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A001018(n):=8^n$
-makelist(A001018(n),n,0,20);
+/* oeis.org/A001018 */
+makelist(8^n, n, 0, 20); /* Martin Ettl, Nov 12 2012 */ (PARI) a(n)=8^n \\ Charles R Greathouse IV, May 10 2014
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

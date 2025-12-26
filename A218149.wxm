@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218149 */
 A218149(n):=3^((6+5*n+n^3)/6)$
 makelist(A218149(n),n,-1,10);
 /* [wxMaxima: input   end   ] */

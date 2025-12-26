@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A010698(n):=if mod(n,2)=0 then 2 else 8$
-makelist(A010698(n),n,0,30);
+/* oeis.org/A010698 */
+A010698(n):=if evenp(n) then 2 else 8$ makelist(A010698(n), n, 0, 30); /* Martin Ettl, Nov 09 2012 */ (PARI) a(n)=n%2*6+2 \\ Charles R Greathouse IV, Jun 11 2015 CROSSREFS Cf. A010674, A010685, A040059, A176055. Sequence in context: A237889 <a href="/A388695" title="Decimal expansion of (1/8) * exp
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

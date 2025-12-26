@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A001539 */
 A001539(n):=(4*n+1)*(4*n+3)$
 makelist(A001539(n),n,0,30);
 /* [wxMaxima: input   end   ] */

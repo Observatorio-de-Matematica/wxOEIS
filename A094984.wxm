@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A094984 */
 A094984(n):=floor(7^n/5^n)$ makelist(A094984(n),n,0,60);
 /* [wxMaxima: input   end   ] */
 

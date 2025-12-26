@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A191628(n):=floor( 3^n/(3*n-2) )$ makelist(A191628(n),n,1,30);
+/* oeis.org/A191628 */
+A191628(n):=floor( 3^n/(3*n-2) )$ makelist(A191628(n), n, 1, 30); /* Martin Ettl, Oct 25 2012 */ CROSSREFS Cf. A191627, A191629. Sequence in context: A143744 A095243 A049921 * A376859 A261999 <a href="/A360701" title="Decimal expansion of arccsc
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

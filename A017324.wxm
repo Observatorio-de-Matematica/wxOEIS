@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A017324 */
 A017324(n):=(10*n+4)^8$
 makelist(A017324(n),n,0,10);
 /* [wxMaxima: input   end   ] */

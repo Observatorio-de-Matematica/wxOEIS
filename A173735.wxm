@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A173735 */
 A173735(n):=(10^n+26)/9$
 makelist(A173735(n),n,1,20);
 /* [wxMaxima: input   end   ] */

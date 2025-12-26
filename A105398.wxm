@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A105398 */
 A105398(n):=if evenp(n) then 4 else 8$
 makelist(A105398(n),n,0,30);
 /* [wxMaxima: input   end   ] */

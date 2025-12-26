@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A220083 */
 A220083(n):=(15*n^2 + 9*n + 2)/2$ makelist(A220083(n),n,0,20);
 /* [wxMaxima: input   end   ] */
 

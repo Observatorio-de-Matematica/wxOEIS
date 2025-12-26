@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(n^7,n,0,20);
+/* oeis.org/A001015 */
+makelist(n^7, n, 0, 20); /* Martin Ettl, Jan 15 2013 */ (PARI) A001015(n)=n^7 \\ Charles R Greathouse IV, Sep 24 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

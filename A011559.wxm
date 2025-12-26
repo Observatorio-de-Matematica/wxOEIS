@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A011559 */
 A011559(n):=stirling2(10,n)$
 makelist(A011559(n),n,1,10);
 /* [wxMaxima: input   end   ] */

@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A189345 */
 makelist(binomial(n^2, 4), n, 1, 56);
 /* [wxMaxima: input   end   ] */
 

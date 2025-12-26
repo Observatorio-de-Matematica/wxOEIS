@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A165800 */
 A165800(n):=50^n$
 makelist(A165800(n),n,0,30);
 /* [wxMaxima: input   end   ] */

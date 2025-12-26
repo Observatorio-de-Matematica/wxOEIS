@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A096045 */
 A096045(n):=3*4^n-2$ makelist(A096045(n),n,0,30);
 /* [wxMaxima: input   end   ] */
 

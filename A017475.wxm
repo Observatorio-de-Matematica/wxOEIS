@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A017475 */
 makelist((11*n+7)^3, n, 0, 30);
 /* [wxMaxima: input   end   ] */
 

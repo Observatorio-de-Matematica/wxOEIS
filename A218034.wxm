@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218034 */
 a[1]:4$ a[n]:=3^(n) + 3*(-1)^n$ makelist(a[n],n,1,40);
 /* [wxMaxima: input   end   ] */
 

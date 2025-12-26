@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A124363 */
 A124363(n):=n^3 + 71*n + 1$
 makelist(A124363(n),n,0,30);
 /* [wxMaxima: input   end   ] */

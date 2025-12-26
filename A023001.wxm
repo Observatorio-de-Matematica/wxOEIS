@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A023001 */
 A023001(n):=floor((8^n-1)/7)$
 makelist(A023001(n),n,0,30);
 /* [wxMaxima: input   end   ] */

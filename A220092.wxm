@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A220092 */
 A220092(n):=((2*n-1)!!+(-1)^((n-1)*(n-2)/2))/2$ makelist(A220092(n),n,1,15);
 /* [wxMaxima: input   end   ] */
 

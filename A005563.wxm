@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(n*(n+2), n, 0, 56);
+/* oeis.org/A005563 */
+makelist(n*(n+2), n, 0, 56); /* Martin Ettl, Oct 15 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

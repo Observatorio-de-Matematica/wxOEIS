@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A199033(n):=sum(binomial(n+k+1, n-k)*binomial(2*n-k+1,k),k,0,n)$ makelist(A199033(n),n,0,22);
+/* oeis.org/A199033 */
+A199033(n):=sum(binomial(n+k+1, n-k)*binomial(2*n-k+1, k), k, 0, n)$ makelist(A199033(n), n, 0, 22); /* Martin Ettl, Nov 15 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

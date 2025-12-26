@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A001542
+/* oeis.org/A001542 */
+a[0]:0$ a[1]:2$ a[n]:=6*a[n-1]-a[n-2]$ A001542(n):=a[n]$ makelist(A001542(x), x, 0, 30); /* Martin Ettl, Nov 03 2012 */ (PARI) {a(n) = imag( (3 + 2*quadgen(8))^n )}; /* Michael Somos, Jan 20 2017 */ (PARI) vector(21, n, 2*polchebyshev(n-1, 2, 33) ) \\ G. C. Greubel, Dec 23 2019
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

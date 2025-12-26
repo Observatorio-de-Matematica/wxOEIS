@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A001566 */
 a[0]:3$
 a[n]:=a[n-1]^2-2$
 A001566(n):=a[n]$

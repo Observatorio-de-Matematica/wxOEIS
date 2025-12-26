@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A007820
+/* oeis.org/A007820 */
+makelist(stirling2(2*n, n), n, 0, 12); /* Emanuele Munarini, Mar 12 2011 */ (PARI) a(n)=stirling(2*n, n, 2); /* Joerg Arndt, Jul 01 2011 */ (PARI) {a(n)=polcoeff(1/prod(k=1, n, 1-k*x +x*O(x^(2*n))), n)} \\ Paul D. Hanna, Oct 17 2012 (PARI) {a(n)=polcoeff(sum(m=1, n, (m^2)^m*exp(-m^2*x+x*O(x^n))*x^m/m!), n)} \\ Paul D. Hanna, Oct 17 2012
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

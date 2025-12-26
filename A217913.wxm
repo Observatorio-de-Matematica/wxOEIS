@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A217913 */
 makelist(stirling2(3*n, n), n, 0, 13);
 /* [wxMaxima: input   end   ] */
 

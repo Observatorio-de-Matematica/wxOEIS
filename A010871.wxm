@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A010871 */
 A010871:32$
 makelist(A010871,n,0,30);
 /* [wxMaxima: input   end   ] */

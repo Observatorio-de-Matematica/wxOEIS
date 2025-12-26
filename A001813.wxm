@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A001813(n):=binomial(n+n, n)*n!$
-makelist(A001813(n),n,0,30);
+/* oeis.org/A001813 */
+makelist(binomial(n+n, n)*n!, n, 0, 30); /* Martin Ettl, Nov 05 2012 */
 /* [wxMaxima: input   end   ] */
 
 

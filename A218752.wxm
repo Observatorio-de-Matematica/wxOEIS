@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A218752(n):=floor(50^n/49)$ 
-makelist(A218752(n), n, 0, 30); /* _Martin Ettl_, Nov 06 2012 */;
+/* oeis.org/A218752 */
+makelist(floor(50^n/49), n, 0, 30); /* Martin Ettl, Nov 06 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

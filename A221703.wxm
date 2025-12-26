@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A221703 */
 A221703(n, s):=(2*s*n-s-3*n+1)*binomial(2*n-2, n-1)-(4/n)*binomial(2*n, n-2)+2^(2*n-1)$
 makelist(A221703(n,3),n,2,40);
 /* [wxMaxima: input   end   ] */

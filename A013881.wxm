@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A013881 */
 A013881(n):=16^(5*n+4)$
 makelist(A013881(n),n,0,10);
 /* [wxMaxima: input   end   ] */

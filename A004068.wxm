@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A004068(n):=5*n^3/6+n/6$ makelist(A004068(n),n,0,20);
+/* oeis.org/A004068 */
+A004068(n):=5*n^3/6+n/6$ makelist(A004068(n), n, 0, 20); /* Martin Ettl, Jan 07 2013 */ (PARI) a(n)=5*n^3/6+n/6 \\ Charles R Greathouse IV, Sep 24 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

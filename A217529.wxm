@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(2^(n-4)*(4*n^2-16*n+23), n, 4, 30);
+/* oeis.org/A217529 */
+makelist(2^(n-4)*(4*n^2-16*n+23), n, 4, 30); /* Martin Ettl, Oct 15 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

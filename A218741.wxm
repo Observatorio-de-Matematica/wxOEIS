@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218741 */
 A218741(n):=(38^n-1)/37$
 makelist(A218741(n),n,0,30);
 /* [wxMaxima: input   end   ] */

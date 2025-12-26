@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A017036 */
 A017036(n):=(7*n+4)^8$
 makelist(A017036(n),n,0,10);
 /* [wxMaxima: input   end   ] */

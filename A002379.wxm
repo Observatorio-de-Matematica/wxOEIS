@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(floor(3^n/2^n), n, 0, 50);
+/* oeis.org/A002379 */
+makelist(floor(3^n/2^n), n, 0, 50); /* Martin Ettl, Oct 17 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

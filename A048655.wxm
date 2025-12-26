@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A048655
+/* oeis.org/A048655 */
+a[0]:1$ a[1]:5$ a[n]:=2*a[n-1]+a[n-2]$ A048655(n):=a[n]$ makelist(A048655(n), n, 0, 30); /* Martin Ettl, Nov 03 2012 */ (PARI) a(n)=([0, 1; 1, 2]^n*[1; 5])[1, 1] \\ Charles R Greathouse IV, Feb 09 2017
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A131509
+/* oeis.org/A131509 */
+A131509(n):=(n^1 + 1)*(n^2 + 2)*(n^3 + 3)/6$ makelist(A131509(n), n, 0, 30); /* Martin Ettl, Nov 03 2012 */ (PARI) vector(20, n, n--; (n+1)*(n^2+2)*(n^3+3)/3!) \\ Derek Orr, Apr 25 2015
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

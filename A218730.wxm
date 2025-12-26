@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A218730 */
 A218730(n):=(27^n-1)/26$
 makelist(A218730(n),n,0,30);
 /* [wxMaxima: input   end   ] */

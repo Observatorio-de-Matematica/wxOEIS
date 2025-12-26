@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A016778 */
 A016778(n):=(3*n+1)^2$
 makelist(A016778(n),n,0,20);
 /* [wxMaxima: input   end   ] */

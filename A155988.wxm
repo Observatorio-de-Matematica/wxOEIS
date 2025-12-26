@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A155988 */
 A155988(n):=(2*n+1)*9^n$
 makelist(A155988(n),n,0,20);
 /* [wxMaxima: input   end   ] */

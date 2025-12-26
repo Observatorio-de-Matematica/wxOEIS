@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A015448
+/* oeis.org/A015448 */
+a[0]:1$ a[1]:1$ a[n]:=4*a[n-1]+a[n-2]$ A015448(n):=a[n]$ makelist(A015448(n), n, 0, 30); /* Martin Ettl, Nov 03 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

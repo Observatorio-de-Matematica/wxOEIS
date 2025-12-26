@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A000272
+/* oeis.org/A000272 */
+A000272[n]:=if n=0 then 1 else n^(n-2)$ makelist(A000272[n], n, 0, 30); /* Martin Ettl, Oct 29 2012 */
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

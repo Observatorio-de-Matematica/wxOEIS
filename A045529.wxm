@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A045529 */
 A045529(n):=fib(3^n)$
 makelist(A045529(n),n,0,10);
 /* [wxMaxima: input   end   ] */

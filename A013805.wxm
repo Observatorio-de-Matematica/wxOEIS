@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A013805 */
 makelist(16^(4*n+3),n,0,20);
 /* [wxMaxima: input   end   ] */
 

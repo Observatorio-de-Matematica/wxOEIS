@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A016784 */
 A016784(n):=(3*n+1)^8$
 makelist(A016784(n),n,0,20);
 /* [wxMaxima: input   end   ] */

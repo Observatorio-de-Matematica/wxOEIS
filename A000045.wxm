@@ -2,7 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-makelist(fib(n),n,0,100);
+/* oeis.org/A000045 */
+makelist(fib(n), n, 0, 100); /* Martin Ettl, Oct 21 2012 */ (PARI) a(n) = fibonacci(n) (PARI) a(n) = imag(quadgen(5)^n) (PARI) a(n)=my(phi=quadgen(5)); (phi^n-(-1/phi)^n)/(2*phi-1) \\ Charles R Greathouse IV, Jun 17 2012
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

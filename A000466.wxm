@@ -2,8 +2,8 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
-A000466(n):=4*n^2-1$
-makelist(A000466(n),n,0,30);
+/* oeis.org/A000466 */
+makelist(4*n^2-1, n, 0, 50); /* Martin Ettl, Nov 12 2012 */ (SageMath) [4*n^2-1 for n in (0..50)] # Bruno Berselli, Sep 24 2015 CROSSREFS Cf. A000290, A001539, A016286, A016742. Factor of A160466. Superset of A037074. Cf. A059100 (curvatures for a Pappus chain). Sequence in context: <a href="/A317182" title="Numbers k such that k = 16*area
 /* [wxMaxima: input   end   ] */
 
 /* Maxima can't load/batch files which end with a comment! */

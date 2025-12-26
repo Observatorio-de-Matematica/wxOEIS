@@ -2,6 +2,7 @@
 /* [ Created with wxMaxima version 12.04.0 ] */
 
 /* [wxMaxima: input   start ] */
+/* oeis.org/A191641 */
 A191641(n):=floor((1+4^n)/(1+4*n))$ makelist(A191641(n),n,1,30);
 /* [wxMaxima: input   end   ] */
 
